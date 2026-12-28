@@ -1,0 +1,17 @@
+# Logs
+*.log
+logs/
+
+# Datos locales de Kafka
+kafka-logs/
+kafka-data/
+data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.iml
